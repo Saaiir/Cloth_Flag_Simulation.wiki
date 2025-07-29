@@ -67,7 +67,7 @@
 
 <p align="center"><img width="800" height="400" alt="15_blend" src="https://github.com/user-attachments/assets/0183f7c6-cd20-42d8-9139-88e580d86423" />
 
-**Step 7:** Now go to **Edit Menu** and select **plugins**.
+**Step 7:** Now go to `Edit` menu and select **plugins**.
 
 <p align="center"><img width="400" height="400" alt="16_blend" src="https://github.com/user-attachments/assets/f3e22392-169b-4ff3-8472-84f131cdc704" />
 
@@ -99,7 +99,7 @@
 
 <p align="center"><img width="800" height="400" alt="23_blend" src="https://github.com/user-attachments/assets/44f79f1b-5026-4b9b-bea3-e2089a6f25be" />
 
-**Step 15:** Now paint the plane as shown leaving slight areas from any side of choice.
+**Step 15:** Now paint the plane as shown leaving slight areas from any side of choice unpainted.
 
 <p align="center"><img width="800" height="400" alt="24_blend" src="https://github.com/user-attachments/assets/0be27f4c-741a-4007-876e-b079145debb6" />
 
@@ -147,7 +147,7 @@
 
 <p align="center"><img width="600" height="400" alt="36_blend" src="https://github.com/user-attachments/assets/c8e28a9c-8c0b-46bf-b063-2cd9d7fe0d3f" />
 
-**Step 27:** Now, in order to make it fell on something, add a new component from **shapes**. In this example, **sphere** is selected.
+**Step 27:** Now, in order to make it fell on something, add a new component from **Shapes**. In this example, **Sphere** is selected.
 
 <p align="center"><img width="400" height="400" alt="37_blend" src="https://github.com/user-attachments/assets/c2f0862a-8902-42c9-b00f-6a7f7281adf2" />
 
@@ -155,7 +155,7 @@
 
 <p align="center"><img width="400" height="400" alt="38_blend" src="https://github.com/user-attachments/assets/765d0f38-033d-4698-a532-8ae5104e2cf2" />
 
-**Step 29:** Now, from the right panel, select the added component. Go to **Physics**.
+**Step 29:** Now, from the right panel, select the added component. Go to **Physics** section.
 
 <p align="center"><img width="400" height="400" alt="39_blend" src="https://github.com/user-attachments/assets/578598f1-8082-442d-860c-b9016091b032" />
 
@@ -163,7 +163,7 @@
 
 <p align="center"><img width="500" height="400" alt="40_blend" src="https://github.com/user-attachments/assets/d957faaf-b983-4224-a56a-3ffc77a51720" />
 
-**Step 31:** Similarly, select the cloth name from right panel and go to **Physics**. Under **Clothing** enable **Collide with Environment** and **Force Collision Update**.
+**Step 31:** Similarly, select the cloth name from right panel and go to **Physics** section. Under **Clothing** enable **Collide with Environment** and **Force Collision Update**.
 
 <p align="center"><img width="500" height="400" alt="41_blend" src="https://github.com/user-attachments/assets/98ca1259-a4f8-4436-a788-34efa54a0312" />
 
@@ -182,7 +182,7 @@
 **Step 35:** Make sure to enable **None** under **MASKS**. Save and close the edit window.
 <p align="center"><img width="800" height=300" alt="45_blend" src="https://github.com/user-attachments/assets/2e2c6bc9-ae5e-4f32-a37d-5ae405470a18" />
 
-**Step 36:** Now select the coth again, from the right details panel, go to **Physics** → **Physics** and enable **Simulate Physics**.
+**Step 36:** Now select the cloth again, from the right details panel, go to **Physics** section → **Physics** and enable **Simulate Physics**.
 
 <p align="center"><img width="800" height=400" alt="46_blend" src="https://github.com/user-attachments/assets/83bc1387-8503-40dc-b0b2-3a05339934d5" />
 

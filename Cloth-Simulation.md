@@ -1,4 +1,4 @@
-# **Cloth plane in Blender**
+# **Cloth Plane in Blender**
 
 **Step 1:** Install and open Blender (version 4.4) software or latest. You will see following display.
 

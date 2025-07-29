@@ -21,7 +21,7 @@
 
 <p align="center"><img width="800" height="400"  alt="4_blend" src="https://github.com/user-attachments/assets/e2d2a7fd-3c78-4545-82f3-d63bc643b7a9" />
 
-**Step 7:** Rotate the middle mouse button, you will see multiple line appearing on plane parallel to selected direction. Increase the lines as per requirenment.
+**Step 7:** Rotate the middle mouse button, you will see multiple lines appearing on plane parallel to selected direction. Increase the lines as per requirenment.
 
 <p align="center"><img width="800" height="400"  alt="5_blend" src="https://github.com/user-attachments/assets/d1a6dd07-6aa5-47e7-ae8a-81775d48e04f" />
  
@@ -29,7 +29,7 @@
 
 <p align="center"><img width="800" height="400"  alt="6_blend" src="https://github.com/user-attachments/assets/7a1d88f0-66f8-42f4-adf2-ddf6195cef57" />
 
-**Step 9:** From top left menu, go to **Object Mode**. The plane will now look like having multiple meshes.
+**Step 9:** From top left menu, go to **Object Mode**. The plane will now have multiple meshes.
 
 <p align="center"><img width="800" height="400"  alt="7_blend" src="https://github.com/user-attachments/assets/240a8bd2-3ae4-4698-aceb-ce5b70412d52" />
 
@@ -37,6 +37,6 @@
 
 <p align="center"><img width="800" height="400"  alt="8_blend" src="https://github.com/user-attachments/assets/e01fda9d-0868-46da-a441-01f025eff060" />
 
-**Step 11:** Name the file and save on your desired location, select → **Export FBX**
+**Step 11:** Select the desired folder location to save file at, name the file and then select → **Export FBX**
 
 <p align="center"><img width="800" height="400" alt="9_blend" src="https://github.com/user-attachments/assets/8778a281-4a07-4da9-905e-d1d7151b877d" />
